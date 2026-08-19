@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T07:45:00Z",
+  "_captured_run_id": "r_77360215aa994381a91b2f9d7349b4e2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA students",
+    "NOTE: Processing inline DATALINES (5 lines)",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote students (5 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

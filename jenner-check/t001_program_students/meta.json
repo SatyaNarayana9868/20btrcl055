@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program_students",
+  "source_file": "program.sas",
+  "source_blob_sha": "aa62608733e2b253b7e4ce05524662ecfa24cb04",
+  "source_commit": "184c5a032abdaa580e0df791515d3ade4137ad05",
+  "notes": "Byte-identical copy of program.sas. Builds a 5-row students dataset (Name/Age/Grade) from inline DATALINES; fully self-contained, no edits needed to run on Jenner."
+}
